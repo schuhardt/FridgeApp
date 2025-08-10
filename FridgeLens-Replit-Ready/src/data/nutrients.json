@@ -1,0 +1,73 @@
+{
+  "Banana": {
+    "calories": 89,
+    "protein_g": 1.1,
+    "carbs_g": 23,
+    "fat_g": 0.3,
+    "fiber_g": 2.6,
+    "potassium_mg": 358,
+    "vitamin_c_mg": 8.7
+  },
+  "Avocado": {
+    "calories": 160,
+    "protein_g": 2.0,
+    "carbs_g": 9,
+    "fat_g": 15,
+    "fiber_g": 7,
+    "potassium_mg": 485,
+    "omega3_mg": 111
+  },
+  "Chicken breast": {
+    "calories": 165,
+    "protein_g": 31,
+    "carbs_g": 0,
+    "fat_g": 3.6
+  },
+  "Eggs": {
+    "calories": 155,
+    "protein_g": 13,
+    "carbs_g": 1.1,
+    "fat_g": 11,
+    "vitamin_d_IU": 87,
+    "iron_mg": 1.2
+  },
+  "Greek yogurt": {
+    "calories": 59,
+    "protein_g": 10,
+    "carbs_g": 3.6,
+    "fat_g": 0.4,
+    "calcium_mg": 110
+  },
+  "Milk": {
+    "calories": 42,
+    "protein_g": 3.4,
+    "carbs_g": 5,
+    "fat_g": 1,
+    "calcium_mg": 125,
+    "vitamin_d_IU": 40
+  },
+  "Bread": {
+    "calories": 265,
+    "protein_g": 9,
+    "carbs_g": 49,
+    "fat_g": 3.2,
+    "fiber_g": 2.4
+  },
+  "Broccoli": {
+    "calories": 55,
+    "protein_g": 3.7,
+    "carbs_g": 11,
+    "fat_g": 0.6,
+    "fiber_g": 3.8,
+    "vitamin_c_mg": 89.2,
+    "iron_mg": 0.7
+  },
+  "Sardines": {
+    "calories": 208,
+    "protein_g": 25,
+    "carbs_g": 0,
+    "fat_g": 11.5,
+    "omega3_mg": 1500,
+    "vitamin_d_IU": 270
+  }
+}

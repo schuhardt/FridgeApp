@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Banana",
+    "location": "pantry",
+    "days_min": 2,
+    "days_max": 5
+  },
+  {
+    "name": "Banana (ripe, refrigerated)",
+    "location": "fridge",
+    "days_min": 5,
+    "days_max": 8
+  },
+  {
+    "name": "Avocado",
+    "location": "pantry",
+    "days_min": 2,
+    "days_max": 5
+  },
+  {
+    "name": "Chicken breast",
+    "location": "fridge",
+    "days_min": 1,
+    "days_max": 2
+  },
+  {
+    "name": "Eggs",
+    "location": "fridge",
+    "days_min": 21,
+    "days_max": 35
+  },
+  {
+    "name": "Greek yogurt",
+    "location": "fridge",
+    "days_min": 7,
+    "days_max": 21
+  },
+  {
+    "name": "Milk",
+    "location": "fridge",
+    "days_min": 5,
+    "days_max": 7
+  },
+  {
+    "name": "Bread",
+    "location": "pantry",
+    "days_min": 3,
+    "days_max": 5
+  },
+  {
+    "name": "Bread",
+    "location": "freezer",
+    "days_min": 30,
+    "days_max": 90
+  }
+]
